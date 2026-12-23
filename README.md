@@ -73,7 +73,7 @@ It allows you to view and edit the raw, binary data of files directly on your de
 
 1. Clone the repository to your local machine:
    ```bash
-   git clone https://github.com/your-username/x-hex-pro.git
+   git clone https://github.com/bytewave-coder/x-hex-pro.git
    ```
 2. Open the project in Android Studio.
 3. Sync the project with Gradle files.
