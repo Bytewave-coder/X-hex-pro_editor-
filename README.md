@@ -1,9 +1,46 @@
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,cpp,python,androidstudio,gradle,cmake,git,github&theme=dark" />
+</p>
+
+![Hex Editor](https://img.shields.io/badge/Hex_Editor-Advanced-00E5FF?style=for-the-badge)
+![Binary](https://img.shields.io/badge/Binary-Analysis-8A2BE2?style=for-the-badge)
+![Offline](https://img.shields.io/badge/100%25-Offline-00C853?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge)
+
 # X-HEX PRO
 
 X-HEX PRO is an advanced, high-performance Hex Editor application for Android, built entirely with modern Kotlin and Jetpack Compose. 
 
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Advanced+Hex+Editor;Binary+Analysis+%7C+File+Inspection;Powered+by+Kotlin+%2B+C%2B%2B+%2B+Python;Built+for+Android+Developers" />
+</p>
+
 It allows you to view and edit the raw, binary data of files directly on your device. Unlike normal text editors, X-HEX PRO displays the fundamental bytes stored on the disk, represented as hexadecimal or binary values.
 
+<h1 align="center">
+  ⚡ BYTEFORGE
+</h1>
+
+<h3 align="center">
+  ⌬ Advanced Hex & Binary Editor
+</h3>
+
+<p align="center">
+  <b>◈ Inspect. Analyse. Edit. Create. ◈</b>
+</p>
+
+<p align="center">
+  Kotlin • C++ • Python • Android
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ENGINE-NATIVE-00E5FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/BUILD-ANDROID-3DDC84?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FOCUS-BINARY-9B59B6?style=flat-square"/>
+</p>
 ## Features
 
 - **Paging & Large File Support**: Seamlessly browse large binary files without loading the entire file into memory at once.
